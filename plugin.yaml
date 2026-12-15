@@ -1,0 +1,7 @@
+name: a0_lite
+title: Lite
+description: "A minimal agent profile built around one terminal, with a short prompt and memory and MCP off by default. It will not remember you, but it will get it done."
+version: 0.1.0
+settings_sections: []
+per_project_config: false
+per_agent_config: false

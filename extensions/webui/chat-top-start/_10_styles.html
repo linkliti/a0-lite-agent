@@ -1,0 +1,79 @@
+<style>
+  /* lite terminal step row: state mark, command, time */
+  .process-step .lite-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .process-step .lite-state {
+    font-size: 1.15em;
+    flex: 0 0 auto;
+  }
+  .process-step .lite-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .process-step .lite-command {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+  }
+  .process-step .lite-clock {
+    flex: 0 0 auto;
+    margin-left: 0.25em;
+    opacity: 0.7;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .process-step .lite-clock:empty {
+    display: none;
+  }
+  /* the purple of a code execution step, here so the row keeps it when that plugin is off */
+  .process-group .EXE {
+    --step-accent: #ba68c8;
+  }
+  .light-mode .process-group .EXE {
+    --step-accent: #7c3aed;
+  }
+  /* the state colours clear 3:1 on every chat background, also at the dimmest point of the pulse */
+  .process-step.lite-done .lite-state {
+    color: #66bb6a;
+  }
+  .process-step.lite-failed .lite-state {
+    color: #e57373;
+  }
+  .process-step.lite-running .lite-state {
+    color: #42a5f5;
+    animation: lite-pulse 1.6s ease-in-out infinite;
+  }
+  .light-mode .process-step.lite-done .lite-state {
+    color: #2e7d32;
+  }
+  .light-mode .process-step.lite-failed .lite-state {
+    color: #c62828;
+  }
+  .light-mode .process-step.lite-running .lite-state {
+    color: #1565c0;
+  }
+  @keyframes lite-pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.8;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .process-step.lite-running .lite-state {
+      animation: none;
+    }
+  }
+</style>

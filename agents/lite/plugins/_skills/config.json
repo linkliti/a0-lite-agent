@@ -1,0 +1,16 @@
+{
+  "max_active_skills": 20,
+  "active_skills": [],
+  "hidden_skills": [],
+  "visibility_policy": {
+    "mode": "custom",
+    "default": "block",
+    "allowed": [
+      "a0-create-plugin",
+      "a0-development",
+      "a0-manage-plugin",
+      "build-skill"
+    ],
+    "blocked": []
+  }
+}

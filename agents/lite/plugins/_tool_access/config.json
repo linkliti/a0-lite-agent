@@ -1,0 +1,11 @@
+{
+  "mode": "custom",
+  "default": "block",
+  "mcp_default": "block",
+  "allowed": [
+    "plugin:a0_lite:terminal",
+    "plugin:_goal:goal",
+    "local:skills_tool"
+  ],
+  "blocked": []
+}
